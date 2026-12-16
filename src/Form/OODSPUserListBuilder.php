@@ -161,8 +161,6 @@ class OODSPUserListBuilder extends UserListBuilder {
 
     }
 
-    \Drupal::logger('locale')->error("148-t");
-
     $header = $this->buildHeader();
 
     if (TableSort::getOrder($header, \Drupal::request())['name'] != $header['docspace_user_status']['data']) {
@@ -175,7 +173,6 @@ class OODSPUserListBuilder extends UserListBuilder {
     $entities = $this->loadDocSpaceInfo($entities);
 
     if (TableSort::getOrder($header, \Drupal::request())['name'] == $header['docspace_user_status']['data']) {
-      \Drupal::logger('locale')->error("15-t");
       $this->sortByDocSpaceUserStatus($entities, TableSort::getSort($header, \Drupal::request()));
     }
 

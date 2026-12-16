@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+## Changed
+- fix debug messages being written to the Drupal log on the users page
+
 ## 1.1.1
 ## Changed 
 - DocSpace JS SDK version 1.0.1 
